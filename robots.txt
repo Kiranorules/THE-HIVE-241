@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /DOSSIERS_PROJETS/
+
+Sitemap: https://kiranorules.github.io/THE-HIVE-241/sitemap.xml
