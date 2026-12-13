@@ -159,7 +159,7 @@
   /* Blueprint Background Grid */
   .blueprint-grid {
     background-size: 40px 40px;
-    background-image: 
+    background-image:
       linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
       linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
   }
@@ -339,7 +339,7 @@
   <!-- Header Sticky -->
   <header class="fixed top-0 inset-x-0 z-40 backdrop-blur-md bg-hive-bg/90 border-b border-hive-line py-3.5">
     <div class="max-w-7xl mx-auto px-6 flex items-center justify-between gap-4">
-      
+
       <a href="#sec-1" class="flex items-center gap-3" aria-label="THE HIVE — Accueil">
         <img src="assets/brand/the-hive-logo.png" alt="Logo officiel THE HIVE" class="w-12 h-10 shrink-0 object-contain">
         <div class="flex flex-col">
@@ -350,13 +350,13 @@
 
       <!-- Navigation Menu -->
       <nav class="hidden lg:flex items-center gap-6 text-xs font-mono uppercase tracking-wider text-hive-muted">
-        <a href="#sec-1" class="hover:text-white transition-colors">01. Accueil</a>
-        <a href="#sec-simulateur" class="hover:text-white transition-colors">02. Simulateur</a>
-        <a href="#sec-services" class="hover:text-white transition-colors">03. Prestations</a>
-        <a href="#sec-projets" class="hover:text-white transition-colors">04. Projets</a>
-        <a href="#sec-equipe" class="hover:text-white transition-colors">05. Équipe</a>
-        <a href="#sec-galerie" class="hover:text-white transition-colors">06. Galerie</a>
-        <a href="#sec-maillage" class="hover:text-white transition-colors">07. Carte & Devis</a>
+        <a href="#sec-1" class="hover:text-white transition-colors">Accueil</a>
+        <a href="#sec-services" class="hover:text-white transition-colors">Prestations</a>
+        <a href="#sec-projets" class="hover:text-white transition-colors">Projets</a>
+        <a href="#sec-simulateur" class="hover:text-white transition-colors">Simulateur</a>
+        <a href="#sec-equipe" class="hover:text-white transition-colors">Équipe</a>
+        <a href="#sec-galerie" class="hover:text-white transition-colors">Galerie</a>
+        <a href="#sec-maillage" class="hover:text-white transition-colors">Carte & Devis</a>
       </nav>
 
       <!-- Action CTA -->
@@ -381,12 +381,10 @@
   </a>
 
   <main>
-    <!-- ==========================================
-         SECTION 01: ACCUEIL & HONEYCOMB ALVÉOLAIRE
-         ========================================== -->
+    <!-- Accueil -->
     <section id="sec-1" class="relative min-h-screen blueprint-grid overflow-hidden flex flex-col justify-center pt-28 pb-16">
       <div class="max-w-7xl mx-auto px-6 w-full flex flex-col items-center">
-        
+
         <div class="text-center z-10 max-w-4xl mx-auto">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-hive-line bg-hive-bgCard text-hive-muted text-xs font-mono uppercase tracking-widest mb-6">
             <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
@@ -442,16 +440,122 @@
       </div>
     </section>
 
-    <!-- ==========================================
-         SECTION 02: ESTIMATEUR DE COÛT / SIMULATEUR DE BUDGET
-         ========================================== -->
-    <section id="sec-simulateur" class="relative py-24 bg-hive-bg border-t border-hive-line">
+    <!-- Prestations -->
+    <section id="sec-services" class="relative py-24 bg-hive-bg border-t border-hive-line">
       <div class="max-w-7xl mx-auto px-6">
-        
+        <div class="max-w-3xl mb-12">
+          <h2 class="text-3xl sm:text-5xl font-title font-bold uppercase tracking-tight text-white mb-5">Nos prestations</h2>
+          <p class="services-summary text-base sm:text-lg text-hive-muted font-light leading-relaxed">
+            THE HIVE accompagne vos projets résidentiels, commerciaux et institutionnels, de l’idée initiale à la réalisation finale.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
+            <span class="font-mono text-xs text-hive-muted">01</span>
+            <h3 class="mt-4 font-title font-bold text-white">Conception architecturale</h3>
+            <p class="mt-2 text-sm text-hive-muted">Conception architecturale et études de faisabilité.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
+            <span class="font-mono text-xs text-hive-muted">02</span>
+            <h3 class="mt-4 font-title font-bold text-white">Études techniques</h3>
+            <p class="mt-2 text-sm text-hive-muted">Plans, études techniques et dossiers d’exécution.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
+            <span class="font-mono text-xs text-hive-muted">03</span>
+            <h3 class="mt-4 font-title font-bold text-white">Visualisations 3D</h3>
+            <p class="mt-2 text-sm text-hive-muted">Rendus 3D immersifs et visualisations de projets.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
+            <span class="font-mono text-xs text-hive-muted">04</span>
+            <h3 class="mt-4 font-title font-bold text-white">Architecture intérieure</h3>
+            <p class="mt-2 text-sm text-hive-muted">Architecture intérieure et choix des matériaux.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
+            <span class="font-mono text-xs text-hive-muted">05</span>
+            <h3 class="mt-4 font-title font-bold text-white">Conception durable</h3>
+            <p class="mt-2 text-sm text-hive-muted">Conception bioclimatique et construction durable.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
+            <span class="font-mono text-xs text-hive-muted">06</span>
+            <h3 class="mt-4 font-title font-bold text-white">Suivi de chantier</h3>
+            <p class="mt-2 text-sm text-hive-muted">Suivi de chantier et accompagnement des maîtres d’ouvrage.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
+            <span class="font-mono text-xs text-hive-muted">07</span>
+            <h3 class="mt-4 font-title font-bold text-white">Rénovation & réhabilitation</h3>
+            <p class="mt-2 text-sm text-hive-muted">Rénovation, extension et réhabilitation.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
+            <span class="font-mono text-xs text-hive-muted">08</span>
+            <h3 class="mt-4 font-title font-bold text-white">Études d’ingénierie</h3>
+            <p class="mt-2 text-sm text-hive-muted">Études VRD, structures et installations techniques.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
+            <span class="font-mono text-xs text-hive-muted">09</span>
+            <h3 class="mt-4 font-title font-bold text-white">Appels d’offres</h3>
+            <p class="mt-2 text-sm text-hive-muted">Conception des dossiers et accompagnement dans la réponse aux appels d’offres.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
+            <span class="font-mono text-xs text-hive-muted">10</span>
+            <h3 class="mt-4 font-title font-bold text-white">Cahiers des charges & consultation</h3>
+            <p class="mt-2 text-sm text-hive-muted">Conception des cahiers des charges et des documents de consultation des entreprises.</p>
+          </article>
+        </div>
+
+        <div class="mt-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5 p-6 sm:p-8 rounded-2xl border border-hive-line bg-hive-bgCard">
+          <p class="text-sm sm:text-base text-white font-light leading-relaxed">
+            De l’idée initiale à la réalisation finale.
+            <span class="block mt-2 font-mono text-xs text-hive-muted">#ConcevoirAutrement</span>
+          </p>
+          <a href="https://wa.me/241077219469?text=Bonjour%20THE%20HIVE%2C%20je%20souhaite%20discuter%20de%20vos%20prestations." target="_blank" rel="noopener" class="shrink-0 inline-flex justify-center px-5 py-3 rounded-xl bg-white text-hive-bg font-title font-bold text-xs uppercase tracking-wider hover:bg-hive-muted transition-all">
+            Parler de mon projet
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="sec-projets" class="relative py-24 bg-hive-bg border-t border-hive-line">
+      <div class="max-w-7xl mx-auto px-6">
+
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div>
-            <div class="font-mono text-xs text-hive-muted tracking-widest uppercase mb-2">SECTION 02 // SIMULATEUR</div>
-            <h2 class="text-3xl sm:text-5xl font-title font-bold uppercase tracking-tight text-white">Estimateur de Coût de Construction</h2>
+            <h2 class="text-3xl sm:text-5xl font-title font-bold uppercase tracking-tight text-white">Nos Projets Conçus</h2>
+          </div>
+
+          <div class="w-full md:w-auto flex flex-col sm:flex-row gap-3">
+          <div class="w-full md:w-80">
+            <label for="q" class="sr-only">Rechercher un projet</label>
+            <input id="q" type="search" placeholder="Rechercher : villa, Mouila, Ntoum..." autocomplete="off" class="w-full px-4 py-2.5 rounded-xl bg-hive-bgCard border border-hive-line text-sm text-white focus:outline-none focus:border-white transition-colors">
+          </div>
+          <a href="https://wa.me/241077219469?text=Bonjour%20THE%20HIVE%2C%20je%20souhaite%20discuter%20de%20vos%20projets." target="_blank" rel="noopener" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl border border-hive-line text-white font-mono text-xs uppercase hover:bg-white hover:text-hive-bg transition-colors">Parler de mon projet</a>
+          </div>
+        </div>
+
+        <p class="font-mono text-xs text-hive-muted mb-2" id="count" aria-live="polite"></p>
+        <button type="button" id="clear-city-filter" class="hidden mb-4 px-3 py-2 rounded-lg border border-hive-line text-hive-muted text-xs hover:text-white hover:border-white">Effacer le filtre géographique</button>
+        <p class="font-mono text-xs text-hive-muted mb-6">Découvrez une sélection d’images de projets.</p>
+
+        <!-- Projects Grid -->
+        <div id="list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <div class="mt-12 text-center">
+          <button type="button" id="more" class="px-6 py-3 rounded-xl border border-white text-white font-mono text-xs uppercase tracking-wider hover:bg-white hover:text-hive-bg transition-all hidden">
+            Voir plus de projets
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Simulateur -->
+    <section id="sec-simulateur" class="relative py-24 bg-hive-bg border-t border-hive-line">
+      <div class="max-w-7xl mx-auto px-6">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <h2 class="text-3xl sm:text-5xl font-title font-bold uppercase tracking-tight text-white">Estimez votre budget</h2>
           </div>
           <p class="text-sm text-hive-muted max-w-md font-light">
             Calculez instantanément le budget prévisionnel global de votre projet au Gabon avec décomposition des postes et possibilité d'envoi direct sur WhatsApp.
@@ -459,7 +563,7 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          
+
           <!-- Paramètres du projet -->
           <div class="lg:col-span-7 p-8 rounded-3xl bg-hive-bgCard border border-hive-line space-y-6">
             <h3 class="text-xl font-title font-bold text-white border-b border-hive-line pb-4 flex items-center justify-between">
@@ -649,130 +753,12 @@
       <section id="budget-print-sheet" aria-hidden="true"></section>
     </section>
 
-    <!-- ==========================================
-         SECTION 03: PRESTATIONS
-         ========================================== -->
-    <section id="sec-services" class="relative py-24 bg-hive-bg border-t border-hive-line">
-      <div class="max-w-7xl mx-auto px-6">
-        <div class="max-w-3xl mb-12">
-          <div class="font-mono text-xs text-hive-muted tracking-widest uppercase mb-2">SECTION 03 // NOTRE SAVOIR-FAIRE</div>
-          <h2 class="text-3xl sm:text-5xl font-title font-bold uppercase tracking-tight text-white mb-5">Nos prestations</h2>
-          <p class="services-summary text-base sm:text-lg text-hive-muted font-light leading-relaxed">
-            THE HIVE accompagne vos projets résidentiels, commerciaux et institutionnels, de l’idée initiale à la réalisation finale.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
-            <span class="font-mono text-xs text-hive-muted">01</span>
-            <h3 class="mt-4 font-title font-bold text-white">Conception architecturale</h3>
-            <p class="mt-2 text-sm text-hive-muted">Conception architecturale et études de faisabilité.</p>
-          </article>
-          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
-            <span class="font-mono text-xs text-hive-muted">02</span>
-            <h3 class="mt-4 font-title font-bold text-white">Études techniques</h3>
-            <p class="mt-2 text-sm text-hive-muted">Plans, études techniques et dossiers d’exécution.</p>
-          </article>
-          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
-            <span class="font-mono text-xs text-hive-muted">03</span>
-            <h3 class="mt-4 font-title font-bold text-white">Visualisations 3D</h3>
-            <p class="mt-2 text-sm text-hive-muted">Rendus 3D immersifs et visualisations de projets.</p>
-          </article>
-          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
-            <span class="font-mono text-xs text-hive-muted">04</span>
-            <h3 class="mt-4 font-title font-bold text-white">Architecture intérieure</h3>
-            <p class="mt-2 text-sm text-hive-muted">Architecture intérieure et choix des matériaux.</p>
-          </article>
-          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
-            <span class="font-mono text-xs text-hive-muted">05</span>
-            <h3 class="mt-4 font-title font-bold text-white">Conception durable</h3>
-            <p class="mt-2 text-sm text-hive-muted">Conception bioclimatique et construction durable.</p>
-          </article>
-          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
-            <span class="font-mono text-xs text-hive-muted">06</span>
-            <h3 class="mt-4 font-title font-bold text-white">Suivi de chantier</h3>
-            <p class="mt-2 text-sm text-hive-muted">Suivi de chantier et accompagnement des maîtres d’ouvrage.</p>
-          </article>
-          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
-            <span class="font-mono text-xs text-hive-muted">07</span>
-            <h3 class="mt-4 font-title font-bold text-white">Rénovation & réhabilitation</h3>
-            <p class="mt-2 text-sm text-hive-muted">Rénovation, extension et réhabilitation.</p>
-          </article>
-          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
-            <span class="font-mono text-xs text-hive-muted">08</span>
-            <h3 class="mt-4 font-title font-bold text-white">Études d’ingénierie</h3>
-            <p class="mt-2 text-sm text-hive-muted">Études VRD, structures et installations techniques.</p>
-          </article>
-          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
-            <span class="font-mono text-xs text-hive-muted">09</span>
-            <h3 class="mt-4 font-title font-bold text-white">Appels d’offres</h3>
-            <p class="mt-2 text-sm text-hive-muted">Conception des dossiers et accompagnement dans la réponse aux appels d’offres.</p>
-          </article>
-          <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
-            <span class="font-mono text-xs text-hive-muted">10</span>
-            <h3 class="mt-4 font-title font-bold text-white">Cahiers des charges & consultation</h3>
-            <p class="mt-2 text-sm text-hive-muted">Conception des cahiers des charges et des documents de consultation des entreprises.</p>
-          </article>
-        </div>
-
-        <div class="mt-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5 p-6 sm:p-8 rounded-2xl border border-hive-line bg-hive-bgCard">
-          <p class="text-sm sm:text-base text-white font-light leading-relaxed">
-            De l’idée initiale à la réalisation finale.
-            <span class="block mt-2 font-mono text-xs text-hive-muted">#ConcevoirAutrement</span>
-          </p>
-          <a href="https://wa.me/241077219469?text=Bonjour%20THE%20HIVE%2C%20je%20souhaite%20discuter%20de%20vos%20prestations." target="_blank" rel="noopener" class="shrink-0 inline-flex justify-center px-5 py-3 rounded-xl bg-white text-hive-bg font-title font-bold text-xs uppercase tracking-wider hover:bg-hive-muted transition-all">
-            Parler de mon projet
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================
-         SECTION 04: PORTFOLIO DE PROJETS & RECHERCHE
-         ========================================== -->
-    <section id="sec-projets" class="relative py-24 bg-hive-bg border-t border-hive-line">
-      <div class="max-w-7xl mx-auto px-6">
-        
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-          <div>
-            <div class="font-mono text-xs text-hive-muted tracking-widest uppercase mb-2">SECTION 04 // RÉALISATIONS</div>
-            <h2 class="text-3xl sm:text-5xl font-title font-bold uppercase tracking-tight text-white">Nos Projets Conçus</h2>
-          </div>
-
-          <div class="w-full md:w-auto flex flex-col sm:flex-row gap-3">
-          <div class="w-full md:w-80">
-            <label for="q" class="sr-only">Rechercher un projet</label>
-            <input id="q" type="search" placeholder="Rechercher : villa, Mouila, Ntoum..." autocomplete="off" class="w-full px-4 py-2.5 rounded-xl bg-hive-bgCard border border-hive-line text-sm text-white focus:outline-none focus:border-white transition-colors">
-          </div>
-          <a href="https://wa.me/241077219469?text=Bonjour%20THE%20HIVE%2C%20je%20souhaite%20discuter%20de%20vos%20projets." target="_blank" rel="noopener" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl border border-hive-line text-white font-mono text-xs uppercase hover:bg-white hover:text-hive-bg transition-colors">Parler de mon projet</a>
-          </div>
-        </div>
-
-        <p class="font-mono text-xs text-hive-muted mb-2" id="count" aria-live="polite"></p>
-        <button type="button" id="clear-city-filter" class="hidden mb-4 px-3 py-2 rounded-lg border border-hive-line text-hive-muted text-xs hover:text-white hover:border-white">Effacer le filtre géographique</button>
-        <p class="font-mono text-xs text-hive-muted mb-6">Découvrez une sélection d’images de projets.</p>
-        
-        <!-- Projects Grid -->
-        <div id="list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-
-        <div class="mt-12 text-center">
-          <button type="button" id="more" class="px-6 py-3 rounded-xl border border-white text-white font-mono text-xs uppercase tracking-wider hover:bg-white hover:text-hive-bg transition-all hidden">
-            Voir plus de projets
-          </button>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ==========================================
-         SECTION 05: ORGANIGRAMME & PARTENAIRES MARQUEE
-         ========================================== -->
+    <!-- Équipe et partenaires -->
     <section id="sec-equipe" class="relative py-24 bg-hive-bg border-t border-hive-line overflow-hidden">
       <div class="max-w-7xl mx-auto px-6">
-        
+
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <div>
-            <div class="font-mono text-xs text-hive-muted tracking-widest uppercase mb-2">SECTION 05 // ORGANISATION</div>
             <h2 class="text-3xl sm:text-5xl font-title font-bold uppercase tracking-tight text-white">Équipe & Partenaires</h2>
           </div>
         </div>
@@ -900,15 +886,12 @@
       </div>
     </section>
 
-    <!-- ==========================================
-         SECTION 06: GALERIE LIGHTBOX PHOTORÉALISTE
-         ========================================== -->
+    <!-- Galerie -->
     <section id="sec-galerie" class="relative py-24 bg-hive-bg border-t border-hive-line">
       <div class="max-w-7xl mx-auto px-6">
-        
+
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div>
-            <div class="font-mono text-xs text-hive-muted tracking-widest uppercase mb-2">SECTION 06 // GALERIE</div>
             <h2 class="text-3xl sm:text-5xl font-title font-bold uppercase tracking-tight text-white">Visualisation 3D & Chantiers</h2>
           </div>
           <p class="text-sm text-hive-muted max-w-md font-light">
@@ -1006,18 +989,15 @@
       <img id="project-image-large" src="" alt="" class="max-h-[85vh] max-w-full object-contain rounded-xl border border-hive-line">
     </div>
 
-    <!-- ==========================================
-         SECTION 07: MAILLAGE GABON & DEVIS DIRECT
-         ========================================== -->
+    <!-- Implantation et devis -->
     <section id="sec-maillage" class="relative py-24 bg-hive-bg border-t border-hive-line">
       <div class="max-w-7xl mx-auto px-6">
-        
+
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          
+
           <!-- Carte Vectorielle du Gabon -->
           <div class="flex flex-col items-center text-center space-y-6">
-            <div class="font-mono text-xs text-hive-muted tracking-widest uppercase">SECTION 07 // IMPLANTATION</div>
-            <h2 class="text-3xl sm:text-5xl font-title font-bold uppercase tracking-tight text-white">Maillage Territorial</h2>
+            <h2 class="text-3xl sm:text-5xl font-title font-bold uppercase tracking-tight text-white">Où nous intervenons</h2>
             <p class="text-sm text-hive-muted max-w-md font-light">
               Cliquez sur un pôle géographique de la carte du Gabon pour afficher nos réalisations géolocalisées.
             </p>
@@ -1025,7 +1005,7 @@
             <div class="relative w-full max-w-[460px] bg-hive-bgCard border border-hive-line p-6 rounded-2xl shadow-xl">
               <svg class="w-full h-auto" viewBox="0 0 500 520">
                 <path class="gabon-shape" d="M 140,40 L 260,30 L 370,65 L 450,150 L 430,300 L 340,460 L 230,480 L 140,410 L 70,270 L 90,150 Z" />
-                
+
                 <line x1="120" y1="160" x2="160" y2="180" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="3 3"/>
                 <line x1="120" y1="160" x2="220" y2="340" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="3 3"/>
                 <line x1="120" y1="160" x2="380" y2="320" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="3 3"/>
@@ -1694,7 +1674,7 @@
     CATS.forEach(function(c){ label[c.k] = c.l; });
 
     var cur = "all", cityFilter = null, honey = document.getElementById("honey"), list = document.getElementById("list"), count = document.getElementById("count");
-    
+
     function countCat(k) {
       return k === "all" ? P.length : P.filter(function(p){ return p[3] === k; }).length;
     }
@@ -2057,7 +2037,7 @@
       Array.prototype.forEach.call(list.querySelectorAll("[data-project-card]"), function(card) {
         renderProjectImages(card.dataset.projectCard, card);
       });
-      
+
       if (rows.length <= show) {
         more.classList.add("hidden");
       } else {
