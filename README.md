@@ -6,7 +6,8 @@ Site vitrine de THE HIVE, bureau d’études techniques basé à Libreville, au 
 
 ## Contenu
 
-- `index.html` — site et interface d’administration intégrés à la page.
+- `index.html` — site vitrine et interface d’administration protégée par Supabase Auth et les règles RLS.
+- `privacy.html` — notice de confidentialité décrivant le formulaire de devis, l’hébergement et la mesure d’audience.
 - `assets/brand/` — ressources de marque.
 - `assets/projects/` — visuels des projets.
 - `supabase-config.js` — paramètres publics de connexion à Supabase et de mesure d’audience.
@@ -29,12 +30,13 @@ Le site est publié avec GitHub Pages à l’adresse indiquée ci-dessus. Pour c
 
 ## Configuration Supabase (facultative)
 
-Le site peut fonctionner comme vitrine statique; Supabase sert aux fonctions d’administration du contenu et des images.
+Le site reste une vitrine statique sans configuration Supabase. L’administration du contenu et des images est désactivée tant que Supabase Auth et ses règles de sécurité ne sont pas configurés; aucun mot de passe local ne permet de contourner cette exigence.
 
 1. Dans le tableau de bord Supabase, exécutez `supabase-setup.sql` une fois dans l’éditeur SQL.
 2. Dans `supabase-config.js`, renseignez l’URL du projet et sa clé **publishable/anon**.
 3. Créez le compte administrateur dans Supabase Auth, puis ajoutez son UUID à `public.hive_admins` avec l’instruction commentée à la fin de `supabase-setup.sql`.
-4. Ne mettez jamais de clé `service_role` dans le site ou dans le dépôt. L’identifiant GA4 reste vide tant que sa configuration et le texte de consentement ne sont pas approuvés.
+4. Les politiques RLS du script autorisent les lectures publiques du contenu publié et réservent les écritures aux UUID présents dans `public.hive_admins`. Ne mettez jamais de clé `service_role` dans le site ou dans le dépôt.
+5. L’identifiant GA4 reste vide tant que sa configuration et le consentement ne sont pas activés. La notice publiée dans `privacy.html` décrit les données du formulaire et les traitements actuellement configurés; faites-la vérifier par un conseil juridique avant de la considérer comme un avis juridique validé.
 
 ## Contact
 
