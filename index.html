@@ -287,30 +287,8 @@
     font-family: 'IBM Plex Sans', sans-serif;
   }
 
-  #budget-print-sheet { display: none; }
   .local-admin-control { display: none !important; }
   .admin-unlocked .local-admin-control { display: inline-flex !important; }
-
-  @media print {
-    body * { visibility: hidden !important; }
-    #budget-print-sheet,
-    #budget-print-sheet * { visibility: visible !important; }
-    #budget-print-sheet {
-      display: block !important;
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      padding: 24px;
-      color: #111;
-      background: #fff;
-      font: 12pt Arial, sans-serif;
-    }
-    #budget-print-sheet h1 { font-size: 22pt; }
-    #budget-print-sheet h2 { margin-top: 20px; font-size: 15pt; }
-    #budget-print-sheet table { width: 100%; border-collapse: collapse; }
-    #budget-print-sheet th,
-    #budget-print-sheet td { padding: 8px; border: 1px solid #999; text-align: left; }
-  }
 </style>
 
 <script type="application/ld+json">
@@ -353,7 +331,6 @@
         <a href="#sec-1" class="hover:text-white transition-colors">Accueil</a>
         <a href="#sec-services" class="hover:text-white transition-colors">Prestations</a>
         <a href="#sec-projets" class="hover:text-white transition-colors">Projets</a>
-        <a href="#sec-simulateur" class="hover:text-white transition-colors">Simulateur</a>
         <a href="#sec-equipe" class="hover:text-white transition-colors">Équipe</a>
         <a href="#sec-galerie" class="hover:text-white transition-colors">Galerie</a>
         <a href="#sec-maillage" class="hover:text-white transition-colors">Carte & Devis</a>
@@ -402,9 +379,6 @@
           </p>
 
           <div class="mt-8 flex flex-wrap justify-center gap-4">
-            <a href="#sec-simulateur" class="px-6 py-3 rounded-xl bg-white text-hive-bg font-title font-bold text-xs uppercase tracking-wider hover:bg-hive-muted transition-all">
-              Simuler votre budget prévisionnel
-            </a>
             <a href="https://wa.me/241077219469?text=Bonjour%20THE%20HIVE%2C%20je%20souhaite%20obtenir%20une%20estimation%20pour%20mon%20projet%20BTP." target="_blank" rel="noopener" class="px-6 py-3 rounded-xl border border-hive-line bg-hive-bgCard text-white font-mono text-xs uppercase tracking-wider hover:bg-hive-bgHover transition-all flex items-center gap-2">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.157 4.228 4.305-1.129z"/></svg>
               Contact Direct WhatsApp
@@ -547,210 +521,6 @@
         </div>
 
       </div>
-    </section>
-
-    <!-- Simulateur -->
-    <section id="sec-simulateur" class="relative py-24 bg-hive-bg border-t border-hive-line">
-      <div class="max-w-7xl mx-auto px-6">
-
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-          <div>
-            <h2 class="text-3xl sm:text-5xl font-title font-bold uppercase tracking-tight text-white">Estimez votre budget</h2>
-          </div>
-          <p class="text-sm text-hive-muted max-w-md font-light">
-            Calculez instantanément le budget prévisionnel global de votre projet au Gabon avec décomposition des postes et possibilité d'envoi direct sur WhatsApp.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-
-          <!-- Paramètres du projet -->
-          <div class="lg:col-span-7 p-8 rounded-3xl bg-hive-bgCard border border-hive-line space-y-6">
-            <h3 class="text-xl font-title font-bold text-white border-b border-hive-line pb-4 flex items-center justify-between">
-              <span>1. Paramètres de l'Ouvrage</span>
-              <span class="font-mono text-xs text-hive-muted font-normal">Devise : FCFA</span>
-            </h3>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label for="sim-type" class="block font-mono text-xs uppercase text-hive-muted mb-2">Type de Bâtiment</label>
-                <select id="sim-type" class="w-full px-4 py-3 rounded-xl bg-hive-bg border border-hive-line text-sm text-white focus:outline-none focus:border-white transition-colors">
-                  <option value="Villa & Maison Résidentielle">Villa & Maison Résidentielle</option>
-                  <option value="Immeuble Résidentiel R+">Immeuble Résidentiel (Appartements)</option>
-                  <option value="Bâtiment Commercial & Tertiaire">Bâtiment Commercial & Tertiaire</option>
-                  <option value="Équipement Public & Institutionnel">Équipement Public & Institutionnel</option>
-                </select>
-              </div>
-
-              <div>
-                <label for="sim-profile" class="block font-mono text-xs uppercase text-hive-muted mb-2">Profil du maître d’ouvrage</label>
-                <select id="sim-profile" class="w-full px-4 py-3 rounded-xl bg-hive-bg border border-hive-line text-sm text-white focus:outline-none focus:border-white transition-colors">
-                  <option value="student">Étudiant</option>
-                  <option value="young-worker">Jeune travailleur</option>
-                  <option value="nonprofit">Association à but non lucratif</option>
-                  <option value="family" selected>Particulier / Famille</option>
-                  <option value="investor">Investisseur</option>
-                  <option value="company">Entreprise</option>
-                </select>
-                <p class="text-[11px] text-hive-muted mt-1 font-mono">Coefficient appliqué : <span id="sim-coefficient">1,00×</span>.</p>
-              </div>
-
-              <div>
-                <label for="sim-surface" class="block font-mono text-xs uppercase text-hive-muted mb-2">Surface à Construire (m²)</label>
-                <input id="sim-surface" type="number" min="1" max="10000" value="180" class="w-full px-4 py-3 rounded-xl bg-hive-bg border border-hive-line text-sm text-white focus:outline-none focus:border-white transition-colors">
-              </div>
-            </div>
-
-            <div>
-              <div class="flex justify-between items-center mb-2">
-                <label for="sim-price" class="font-mono text-xs uppercase text-hive-muted">Prix de base (FCFA / m²)</label>
-                <span id="sim-price-val" class="font-mono text-xs text-white font-bold">500 000 FCFA / m²</span>
-              </div>
-              <input id="sim-price" type="range" min="0" max="2000000" step="10000" value="500000" class="w-full accent-white bg-hive-bg rounded-lg cursor-pointer h-2">
-              <p class="text-[11px] text-hive-muted mt-1 font-mono">Valeur d’exemple non contractuelle, à valider par THE HIVE selon le standing et le cahier des charges. Ce calcul ne constitue pas un devis.</p>
-            </div>
-
-            <div class="border-t border-hive-line pt-4 space-y-3">
-              <h4 class="font-mono text-xs uppercase text-hive-muted">Programme de pièces</h4>
-              <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                <div>
-                  <label for="room-bedrooms" class="block text-xs text-hive-muted mb-1">Chambres</label>
-                  <input id="room-bedrooms" type="number" min="0" max="30" value="3" class="w-full px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-sm text-white">
-                </div>
-                <div>
-                  <label for="room-bathrooms" class="block text-xs text-hive-muted mb-1">Salles de bain</label>
-                  <input id="room-bathrooms" type="number" min="0" max="20" value="2" class="w-full px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-sm text-white">
-                </div>
-                <div>
-                  <label for="room-roof" class="block text-xs text-hive-muted mb-1">Toiture</label>
-                  <select id="room-roof" class="w-full px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-sm text-white">
-                    <option>Toiture plate</option>
-                    <option>Dalle béton / terrasse</option>
-                    <option>Bac acier</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="room-kitchen" class="block text-xs text-hive-muted mb-1">Cuisine</label>
-                  <select id="room-kitchen" class="w-full px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-sm text-white">
-                    <option>Cuisine ouverte</option>
-                    <option>Cuisine fermée</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="room-parking" class="block text-xs text-hive-muted mb-1">Stationnement</label>
-                  <select id="room-parking" class="w-full px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-sm text-white">
-                    <option>Aucun</option>
-                    <option>Garage</option>
-                    <option>Carport</option>
-                  </select>
-                </div>
-              </div>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-                <label class="flex items-center gap-2 p-3 rounded-lg bg-hive-bg border border-hive-line"><input id="room-living" type="checkbox" checked class="accent-white"> Séjour</label>
-                <label class="flex items-center gap-2 p-3 rounded-lg bg-hive-bg border border-hive-line"><input id="room-dining" type="checkbox" checked class="accent-white"> Salle à manger séparée (SAM)</label>
-                <label class="flex items-center gap-2 p-3 rounded-lg bg-hive-bg border border-hive-line"><input id="room-storage" type="checkbox" class="accent-white"> Dressing / placards</label>
-                <label class="flex items-center gap-2 p-3 rounded-lg bg-hive-bg border border-hive-line"><input id="room-laundry" type="checkbox" class="accent-white"> Buanderie / cellier</label>
-              </div>
-            </div>
-
-            <div class="border-t border-hive-line pt-4 space-y-3">
-              <span class="block font-mono text-xs uppercase text-hive-muted mb-2">Prestations Annexes & Provisions (Optionnel)</span>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <label class="text-xs text-hive-muted" data-cost-label="terrain">Préparation du terrain (%)
-                  <input id="opt-terrain" type="number" min="0" max="100" step="0.5" value="0" class="mt-1 w-full px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-white">
-                </label>
-                <label class="text-xs text-hive-muted" data-cost-label="studies">Études & honoraires (%)
-                  <input id="opt-etudes" type="number" min="0" max="100" step="0.5" value="0" class="mt-1 w-full px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-white">
-                </label>
-                <label class="text-xs text-hive-muted" data-cost-label="plans">Plans architecturaux et techniques (%)
-                  <input id="opt-plans" type="number" min="0" max="100" step="0.5" value="0" class="mt-1 w-full px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-white">
-                </label>
-                <label class="text-xs text-hive-muted" data-cost-label="amenities">Aménagements extérieurs (%)
-                  <input id="opt-aménagements" type="number" min="0" max="100" step="0.5" value="0" class="mt-1 w-full px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-white">
-                </label>
-                <label class="text-xs text-hive-muted" data-cost-label="contingency">Provision pour imprévus (%)
-                  <input id="opt-imprévus" type="number" min="0" max="100" step="0.5" value="0" class="mt-1 w-full px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-white">
-                </label>
-              </div>
-              <p class="text-[11px] text-hive-muted font-mono">Les taux des plans et autres postes sont à saisir selon les devis validés ; aucun pourcentage local n’est présumé.</p>
-            </div>
-          </div>
-
-          <!-- Résultat du Calcul & Synthèse -->
-          <div class="lg:col-span-5 p-8 rounded-3xl bg-hive-bgCard border border-hive-line glow-border space-y-6">
-            <h3 class="text-xl font-title font-bold text-white border-b border-hive-line pb-4 flex items-center justify-between">
-              <span>2. Budget Prévisionnel</span>
-              <span class="w-2.5 h-2.5 rounded-full bg-hive-muted animate-pulse"></span>
-            </h3>
-
-            <div class="p-6 rounded-2xl bg-hive-bg border border-hive-line text-center">
-              <span class="font-mono text-xs uppercase text-hive-muted block mb-1">Budget Global Estimé</span>
-              <b id="res-total" class="text-3xl sm:text-4xl font-title font-extrabold text-white block">0 FCFA</b>
-              <span class="text-[11px] text-hive-muted font-mono mt-1 block">Estimation indicative, hors taxes non renseignées</span>
-            </div>
-
-            <!-- Ventilation des Postes -->
-            <div class="space-y-3 font-mono text-xs">
-              <div class="flex justify-between items-center p-3 rounded-xl bg-hive-bg border border-hive-line">
-                <span class="text-hive-muted">Gros-Œuvre & Construction :</span>
-                <strong id="res-construction" class="text-white">0 FCFA</strong>
-              </div>
-
-              <div class="flex justify-between items-center p-3 rounded-xl bg-hive-bg border border-hive-line">
-                <span class="text-hive-muted">Préparation Terrain :</span>
-                <strong id="res-terrain" class="text-white">0 FCFA</strong>
-              </div>
-
-              <div class="flex justify-between items-center p-3 rounded-xl bg-hive-bg border border-hive-line">
-                <span class="text-hive-muted">Études & Honoraires :</span>
-                <strong id="res-etudes" class="text-white">0 FCFA</strong>
-              </div>
-
-              <div class="flex justify-between items-center p-3 rounded-xl bg-hive-bg border border-hive-line">
-                <span class="text-hive-muted">Plans architecturaux & techniques :</span>
-                <strong id="res-plans" class="text-white">0 FCFA</strong>
-              </div>
-
-              <div class="flex justify-between items-center p-3 rounded-xl bg-hive-bg border border-hive-line">
-                <span class="text-hive-muted">Aménagements :</span>
-                <strong id="res-amenagements" class="text-white">0 FCFA</strong>
-              </div>
-
-              <div class="flex justify-between items-center p-3 rounded-xl bg-hive-bg border border-hive-line">
-                <span class="text-hive-muted">Provision Imprévus :</span>
-                <strong id="res-imprevus" class="text-white">0 FCFA</strong>
-              </div>
-            </div>
-
-            <!-- Jauge visuelle de ventilation -->
-            <div>
-              <div class="flex justify-between text-[10px] font-mono text-hive-muted mb-1">
-                <span>Construction (Gros-œuvre)</span>
-                <span>Annexes & Honoraires</span>
-              </div>
-              <div class="w-full h-2.5 rounded-full bg-hive-bg overflow-hidden flex border border-hive-line">
-                <div id="bar-const" class="bg-white h-full transition-all duration-300" style="width: 0%;"></div>
-                <div id="bar-annex" class="bg-hive-muted h-full transition-all duration-300" style="width: 0%;"></div>
-              </div>
-            </div>
-
-            <!-- Envoi WhatsApp avec résultat -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <button type="button" id="btn-sim-wa" class="w-full py-4 rounded-xl bg-white text-hive-bg font-title font-bold text-xs uppercase tracking-wider hover:bg-hive-muted transition-all flex items-center justify-center gap-2 shadow-xl">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.157 4.228 4.305-1.129z"/></svg>
-              Transmettre cette estimation sur WhatsApp
-            </button>
-            <button type="button" id="btn-sim-print" class="w-full py-4 rounded-xl border border-hive-line text-white font-title font-bold text-xs uppercase tracking-wider hover:bg-white hover:text-hive-bg transition-all">
-              Exporter en PDF / Imprimer
-            </button>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-      <section id="budget-print-sheet" aria-hidden="true"></section>
     </section>
 
     <!-- Équipe et partenaires -->
@@ -1154,13 +924,6 @@
         </section>
 
         <section class="border-t border-hive-line pt-6">
-          <h3 class="font-title text-lg font-bold text-white mb-2">Paramètres de l’estimateur</h3>
-          <p class="text-xs text-hive-muted mb-4">Chaque poste peut être un pourcentage du coût des travaux ou un forfait FCFA. Les valeurs sont à valider par THE HIVE. Le programme des pièces décrit le besoin et ne modifie pas automatiquement la surface ni le coût.</p>
-          <div id="admin-estimator-fields" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
-          <button type="button" id="save-estimator" class="mt-4 px-5 py-3 rounded-xl bg-white text-hive-bg font-title font-bold text-xs uppercase">Enregistrer l’estimateur</button>
-        </section>
-
-        <section class="border-t border-hive-line pt-6">
           <h3 class="font-title text-lg font-bold text-white mb-2">Sauvegarde et transfert</h3>
           <p class="text-xs text-hive-muted mb-4">Exportez ou importez les textes, paramètres et images de ce navigateur. En mode Supabase, les changements publiés sont partagés avec les visiteurs.</p>
           <div class="flex flex-col sm:flex-row gap-3">
@@ -1229,17 +992,8 @@
 
   <!-- Application Logic JS -->
   <script>
-    // --- SIMULATEUR DE BUDGET EN FCFA ---
     var ADMIN_SETTINGS_KEY = "the-hive-admin-settings";
     var ADMIN_PASSWORD_KEY = "the-hive-admin-password-hash";
-    var PROFILE_COEFFICIENT_DEFAULTS = {
-      student: 1,
-      "young-worker": 1,
-      nonprofit: 1,
-      family: 1,
-      investor: 1,
-      company: 1
-    };
     var DEFAULT_PARTNERS = [
       { id: "mbia-wane", name: "MBIA WANÈ" },
       { id: "sawana-services", name: "Sawana Services" },
@@ -1250,24 +1004,6 @@
       "mbia-wane": "assets/brand/partners/mbia-wane.jpg",
       "sawana-services": "assets/brand/partners/sawana-services.jpg"
     };
-    var siteSettings = loadSiteSettings();
-    var PROFILE_COEFFICIENTS = Object.assign({}, PROFILE_COEFFICIENT_DEFAULTS, siteSettings.coefficients || {});
-    var PROFILE_COST_RATES = Object.assign({ terrain: 0, studies: 0, plans: 0, amenities: 0, contingency: 0 }, siteSettings.rates || {});
-    var COST_ITEM_LABELS = {
-      terrain: "Préparation du terrain",
-      studies: "Études et honoraires",
-      plans: "Plans architecturaux et techniques",
-      amenities: "Aménagements extérieurs",
-      contingency: "Provision pour imprévus"
-    };
-    var PROFILE_COST_ITEMS = Object.assign({
-      terrain: { mode: "percent", value: PROFILE_COST_RATES.terrain * 100 },
-      studies: { mode: "percent", value: PROFILE_COST_RATES.studies * 100 },
-      plans: { mode: "percent", value: PROFILE_COST_RATES.plans * 100 },
-      amenities: { mode: "percent", value: PROFILE_COST_RATES.amenities * 100 },
-      contingency: { mode: "percent", value: PROFILE_COST_RATES.contingency * 100 }
-    }, siteSettings.costItems || {});
-    var sitePartners = Array.isArray(siteSettings.partners) ? siteSettings.partners : DEFAULT_PARTNERS.slice();
 
     function loadSiteSettings() {
       try {
@@ -1278,6 +1014,9 @@
         return {};
       }
     }
+
+    var siteSettings = loadSiteSettings();
+    var sitePartners = Array.isArray(siteSettings.partners) ? siteSettings.partners : DEFAULT_PARTNERS.slice();
 
     function saveSiteSettings() {
       localStorage.setItem(ADMIN_SETTINGS_KEY, JSON.stringify(siteSettings));
@@ -1308,17 +1047,7 @@
         if (result.error) throw result.error;
         if (!result.data) return;
         siteSettings = Object.assign({}, siteSettings, result.data.value || {});
-        PROFILE_COEFFICIENTS = Object.assign({}, PROFILE_COEFFICIENT_DEFAULTS, siteSettings.coefficients || {});
-        PROFILE_COST_RATES = Object.assign({ terrain: 0, studies: 0, plans: 0, amenities: 0, contingency: 0 }, siteSettings.rates || {});
-        PROFILE_COST_ITEMS = Object.assign({
-          terrain: { mode: "percent", value: PROFILE_COST_RATES.terrain * 100 },
-          studies: { mode: "percent", value: PROFILE_COST_RATES.studies * 100 },
-          plans: { mode: "percent", value: PROFILE_COST_RATES.plans * 100 },
-          amenities: { mode: "percent", value: PROFILE_COST_RATES.amenities * 100 },
-          contingency: { mode: "percent", value: PROFILE_COST_RATES.contingency * 100 }
-        }, siteSettings.costItems || {});
         sitePartners = Array.isArray(siteSettings.partners) ? siteSettings.partners : DEFAULT_PARTNERS.slice();
-        syncCostControls();
       });
     }
 
@@ -1350,24 +1079,6 @@
       document.getElementById("admin-password").minLength = 1;
     }
 
-    document.getElementById("opt-terrain").value = PROFILE_COST_RATES.terrain * 100;
-    document.getElementById("opt-etudes").value = PROFILE_COST_RATES.studies * 100;
-    document.getElementById("opt-plans").value = PROFILE_COST_RATES.plans * 100;
-    document.getElementById("opt-aménagements").value = PROFILE_COST_RATES.amenities * 100;
-    document.getElementById("opt-imprévus").value = PROFILE_COST_RATES.contingency * 100;
-    if (Number.isFinite(Number(siteSettings.priceM2)) && Number(siteSettings.priceM2) > 0) {
-      document.getElementById("sim-price").value = siteSettings.priceM2;
-    }
-
-    var PROFILE_LABELS = {
-      student: "Étudiant",
-      "young-worker": "Jeune travailleur",
-      nonprofit: "Association à but non lucratif",
-      family: "Particulier / Famille",
-      investor: "Investisseur",
-      company: "Entreprise"
-    };
-
     function trackEvent(name, parameters) {
       if (localStorage.getItem("the-hive-analytics-consent") === "accepted" &&
           typeof window.gtag === "function") window.gtag("event", name, parameters || {});
@@ -1394,10 +1105,6 @@
       if (accepted) loadGA4AfterConsent();
       else if (typeof window.gtag === "function") {
         window.gtag("consent", "update", { analytics_storage: "denied" });
-        document.cookie.split(";").forEach(function(cookie) {
-          var name = cookie.split("=")[0].trim();
-          if (name.indexOf("_ga") === 0) document.cookie = name + "=; Max-Age=0; path=/";
-        });
       }
     }
 
@@ -1410,187 +1117,6 @@
     document.getElementById("analytics-decline").addEventListener("click", function() { setAnalyticsConsent(false); });
     document.getElementById("privacy-preferences").addEventListener("click", function() {
       document.getElementById("analytics-consent").classList.remove("hidden");
-    });
-
-    function fmtCFA(v) {
-      return new Intl.NumberFormat('fr-FR').format(Math.round(v)) + " FCFA";
-    }
-
-    function fmtPercent(rate) {
-      return (rate * 100).toLocaleString("fr-FR", { maximumFractionDigits: 2 });
-    }
-
-    function syncCostControls() {
-      Object.keys(COST_ITEM_LABELS).forEach(function(key) {
-        var item = PROFILE_COST_ITEMS[key] || { mode: "percent", value: 0 };
-        var input = document.getElementById("opt-" + (key === "studies" ? "etudes" : key === "amenities" ? "aménagements" : key === "contingency" ? "imprévus" : key));
-        var label = document.querySelector('[data-cost-label="' + key + '"]');
-        if (!input || !label) return;
-        input.value = Number(item.value) || 0;
-        input.max = item.mode === "flat" ? "2000000000" : "100";
-        input.step = item.mode === "flat" ? "10000" : "0.5";
-        label.firstChild.nodeValue = COST_ITEM_LABELS[key] + (item.mode === "flat" ? " (forfait FCFA)" : " (%)");
-      });
-    }
-
-    function costDescription(key) {
-      var item = PROFILE_COST_ITEMS[key] || { mode: "percent", value: 0 };
-      var inputId = "opt-" + (key === "studies" ? "etudes" : key === "amenities" ? "aménagements" : key === "contingency" ? "imprévus" : key);
-      var input = document.getElementById(inputId);
-      var value = input ? Math.max(0, Number(input.value) || 0) : Number(item.value) || 0;
-      return item.mode === "flat"
-        ? fmtCFA(value)
-        : fmtPercent(Math.min(100, value) / 100) + "%";
-    }
-
-    syncCostControls();
-
-    function getProjectProgram() {
-      var selected = function(id) { return document.getElementById(id); };
-      return {
-        bedrooms: Math.max(0, Number(selected("room-bedrooms").value) || 0),
-        bathrooms: Math.max(0, Number(selected("room-bathrooms").value) || 0),
-        living: selected("room-living").checked,
-        dining: selected("room-dining").checked,
-        kitchen: selected("room-kitchen").value,
-        storage: selected("room-storage").checked,
-        laundry: selected("room-laundry").checked,
-        parking: selected("room-parking").value,
-        roof: selected("room-roof").value
-      };
-    }
-
-    function describeProjectProgram(program) {
-      return [
-        program.bedrooms + " chambre(s)",
-        program.bathrooms + " salle(s) de bain",
-        program.living ? "séjour" : "",
-        program.dining ? "SAM séparée" : "",
-        program.kitchen,
-        program.storage ? "dressing / placards" : "",
-        program.laundry ? "buanderie / cellier" : "",
-        program.parking === "Aucun" ? "" : program.parking,
-        program.roof
-      ].filter(Boolean).join(", ");
-    }
-
-    function calculateBudget() {
-      var type = document.getElementById("sim-type").value;
-      var surf = parseFloat(document.getElementById("sim-surface").value) || 0;
-      var priceM2 = parseFloat(document.getElementById("sim-price").value) || 0;
-      var profile = document.getElementById("sim-profile").value;
-      var coefficient = Number.isFinite(PROFILE_COEFFICIENTS[profile]) ? PROFILE_COEFFICIENTS[profile] : 1;
-      var optionCost = function(key, id) {
-        var item = PROFILE_COST_ITEMS[key] || { mode: "percent", value: 0 };
-        var value = Math.max(0, parseFloat(document.getElementById(id).value) || 0);
-        return item.mode === "flat" ? value : costBase * Math.min(100, value) / 100;
-      };
-
-      document.getElementById("sim-price-val").textContent = priceM2 ? fmtCFA(priceM2) + " / m²" : "À définir";
-      document.getElementById("sim-coefficient").textContent = coefficient.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + "×";
-
-      var effectivePriceM2 = priceM2 * coefficient;
-      var costBase = surf * effectivePriceM2;
-      var costTerrain = optionCost("terrain", "opt-terrain");
-      var costEtudes = optionCost("studies", "opt-etudes");
-      var costPlans = optionCost("plans", "opt-plans");
-      var costAmenag = optionCost("amenities", "opt-aménagements");
-      var costImprev = optionCost("contingency", "opt-imprévus");
-
-      var total = costBase + costTerrain + costEtudes + costPlans + costAmenag + costImprev;
-
-      document.getElementById("res-construction").textContent = fmtCFA(costBase);
-      document.getElementById("res-terrain").textContent = fmtCFA(costTerrain);
-      document.getElementById("res-etudes").textContent = fmtCFA(costEtudes);
-      document.getElementById("res-plans").textContent = fmtCFA(costPlans);
-      document.getElementById("res-amenagements").textContent = fmtCFA(costAmenag);
-      document.getElementById("res-imprevus").textContent = fmtCFA(costImprev);
-      document.getElementById("res-total").textContent = fmtCFA(total);
-
-      var pBase = total ? (costBase / total) * 100 : 0;
-      document.getElementById("bar-const").style.width = pBase + "%";
-      document.getElementById("bar-annex").style.width = (100 - pBase) + "%";
-
-      return {
-        type: type,
-        surf: surf,
-        priceM2: priceM2,
-        effectivePriceM2: effectivePriceM2,
-        profile: PROFILE_LABELS[profile],
-        coefficient: coefficient,
-        program: getProjectProgram(),
-        costs: { terrain: costTerrain, studies: costEtudes, plans: costPlans, amenities: costAmenag, contingency: costImprev },
-        costItems: PROFILE_COST_ITEMS,
-        base: costBase,
-        terrain: costTerrain,
-        etudes: costEtudes,
-        plans: costPlans,
-        amenag: costAmenag,
-        imprev: costImprev,
-        total: total
-      };
-    }
-
-    ["sim-type", "sim-profile", "sim-surface", "sim-price", "room-bedrooms", "room-bathrooms", "room-living", "room-dining", "room-kitchen", "room-storage", "room-laundry", "room-parking", "room-roof", "opt-terrain", "opt-etudes", "opt-plans", "opt-aménagements", "opt-imprévus"].forEach(function(id) {
-      var el = document.getElementById(id);
-      if (el) {
-        el.addEventListener("input", calculateBudget);
-        el.addEventListener("change", calculateBudget);
-      }
-    });
-
-    calculateBudget();
-
-    document.getElementById("btn-sim-wa").addEventListener("click", function() {
-      var b = calculateBudget();
-      var msg = "Bonjour THE HIVE,\n\nVoici les paramètres de mon estimation prévisionnelle :\n" +
-                "• Ouvrage : " + b.type + "\n" +
-                "• Profil : " + b.profile + " (coefficient " + b.coefficient + ")\n" +
-                "• Surface : " + b.surf + " m²\n" +
-                "• Prix de base saisi : " + fmtCFA(b.priceM2) + " / m²\n" +
-                "• Prix après coefficient : " + fmtCFA(b.effectivePriceM2) + " / m²\n" +
-                "• Programme : " + describeProjectProgram(b.program) + "\n" +
-                "-----------------------------------\n" +
-                "• Travaux : " + fmtCFA(b.base) + "\n" +
-                "• Préparation du terrain (" + costDescription("terrain") + ") : " + fmtCFA(b.terrain) + "\n" +
-                "• Études et honoraires (" + costDescription("studies") + ") : " + fmtCFA(b.etudes) + "\n" +
-                "• Plans architecturaux et techniques (" + costDescription("plans") + ") : " + fmtCFA(b.plans) + "\n" +
-                "• Aménagements extérieurs (" + costDescription("amenities") + ") : " + fmtCFA(b.amenag) + "\n" +
-                "• Imprévus (" + costDescription("contingency") + ") : " + fmtCFA(b.imprev) + "\n" +
-                "-----------------------------------\n" +
-                "TOTAL PRÉVISIONNEL : " + fmtCFA(b.total) + "\n\n" +
-                "Cette estimation est indicative. Merci de me recontacter pour valider le chiffrage.";
-
-      trackEvent("simulation_whatsapp", { event_category: "Engagement", event_label: b.type, value: b.total });
-      window.open("https://wa.me/241077219469?text=" + encodeURIComponent(msg), "_blank", "noopener");
-    });
-
-    document.getElementById("btn-sim-print").addEventListener("click", function() {
-      var b = calculateBudget();
-      var sheet = document.getElementById("budget-print-sheet");
-      var program = describeProjectProgram(b.program);
-      sheet.innerHTML = '<h1>THE HIVE — Synthèse budgétaire</h1>' +
-        '<p>Estimation indicative — à confirmer par devis professionnel.</p>' +
-        '<h2>Projet</h2><table><tbody>' +
-        '<tr><th>Ouvrage</th><td>' + b.type + '</td></tr>' +
-        '<tr><th>Maître d’ouvrage</th><td>' + b.profile + ' (coefficient ' + b.coefficient + ')</td></tr>' +
-        '<tr><th>Surface</th><td>' + b.surf + ' m²</td></tr>' +
-        '<tr><th>Programme de pièces</th><td>' + program + '</td></tr>' +
-        '<tr><th>Prix de base saisi</th><td>' + fmtCFA(b.priceM2) + ' / m²</td></tr>' +
-        '<tr><th>Prix après coefficient</th><td>' + fmtCFA(b.effectivePriceM2) + ' / m²</td></tr>' +
-        '</tbody></table><h2>Budget estimatif</h2><table><tbody>' +
-        '<tr><th>Travaux</th><td>' + fmtCFA(b.base) + '</td></tr>' +
-        '<tr><th>Préparation du terrain (' + costDescription("terrain") + ')</th><td>' + fmtCFA(b.terrain) + '</td></tr>' +
-        '<tr><th>Études et honoraires (' + costDescription("studies") + ')</th><td>' + fmtCFA(b.etudes) + '</td></tr>' +
-        '<tr><th>Plans architecturaux et techniques (' + costDescription("plans") + ')</th><td>' + fmtCFA(b.plans) + '</td></tr>' +
-        '<tr><th>Aménagements extérieurs (' + costDescription("amenities") + ')</th><td>' + fmtCFA(b.amenag) + '</td></tr>' +
-        '<tr><th>Provision pour imprévus (' + costDescription("contingency") + ')</th><td>' + fmtCFA(b.imprev) + '</td></tr>' +
-        '<tr><th>Total prévisionnel</th><td><strong>' + fmtCFA(b.total) + '</strong></td></tr>' +
-        '</tbody></table><p>Établi le ' + new Intl.DateTimeFormat("fr-FR").format(new Date()) + ' — THE HIVE BTP, Libreville.</p>';
-      sheet.setAttribute("aria-hidden", "false");
-      trackEvent("budget_pdf_print", { value: b.total, event_label: b.type });
-      window.print();
-      window.setTimeout(function() { sheet.setAttribute("aria-hidden", "true"); }, 1000);
     });
 
     // --- DATASET DES 37 PROJETS RÉELS ---
@@ -2262,7 +1788,6 @@
     var COPY_TARGETS = [
       { key: "home-navigation", label: "Navigation — Accueil", selector: 'header nav a[href="#sec-1"]' },
       { key: "home-description", label: "Accueil — texte d’introduction", selector: ".hero-subtitle" },
-      { key: "budget-heading", label: "Estimateur — titre", selector: "#sec-simulateur h2" },
       { key: "services-heading", label: "Prestations — titre", selector: "#sec-services h2" },
       { key: "services-summary", label: "Prestations — présentation", selector: "#sec-services .services-summary" },
       { key: "projects-heading", label: "Projets — titre", selector: "#sec-projets h2" },
@@ -2430,91 +1955,6 @@
       });
     }
 
-    function buildEstimatorEditor() {
-      var container = document.getElementById("admin-estimator-fields");
-      container.replaceChildren();
-      var profiles = [
-        ["student", "Étudiant"],
-        ["young-worker", "Jeune travailleur"],
-        ["nonprofit", "Association"],
-        ["family", "Particulier / Famille"],
-        ["investor", "Investisseur"],
-        ["company", "Entreprise"]
-      ];
-      var coefficients = document.createElement("div");
-      coefficients.className = "space-y-3";
-      profiles.forEach(function(profile) {
-        var label = document.createElement("label");
-        label.className = "flex items-center justify-between gap-3 text-xs text-hive-muted";
-        var text = document.createElement("span");
-        text.textContent = "Coefficient — " + profile[1];
-        var input = document.createElement("input");
-        input.type = "number";
-        input.min = "0";
-        input.max = "10";
-        input.step = "0.05";
-        input.value = PROFILE_COEFFICIENTS[profile[0]];
-        input.className = "w-28 px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-white";
-        input.dataset.profileCoefficient = profile[0];
-        label.appendChild(text);
-        label.appendChild(input);
-        coefficients.appendChild(label);
-      });
-      var rates = document.createElement("div");
-      rates.className = "space-y-3";
-      Object.keys(COST_ITEM_LABELS).forEach(function(key) {
-        var row = document.createElement("div");
-        row.className = "grid grid-cols-1 sm:grid-cols-[1fr_9rem_9rem] gap-2 items-center";
-        var text = document.createElement("span");
-        text.className = "text-xs text-hive-muted";
-        text.textContent = COST_ITEM_LABELS[key];
-        var mode = document.createElement("select");
-        mode.className = "px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-white";
-        mode.dataset.costMode = key;
-        [["percent", "Pourcentage"], ["flat", "Forfait FCFA"]].forEach(function(optionData) {
-          var option = document.createElement("option");
-          option.value = optionData[0];
-          option.textContent = optionData[1];
-          mode.appendChild(option);
-        });
-        var input = document.createElement("input");
-        input.type = "number";
-        input.min = "0";
-        input.max = "2000000000";
-        input.step = "0.5";
-        var item = PROFILE_COST_ITEMS[key] || { mode: "percent", value: 0 };
-        mode.value = item.mode === "flat" ? "flat" : "percent";
-        input.value = item.value;
-        input.className = "px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-white";
-        input.dataset.costValue = key;
-        input.max = mode.value === "flat" ? "2000000000" : "100";
-        input.step = mode.value === "flat" ? "10000" : "0.5";
-        mode.addEventListener("change", function() {
-          input.max = mode.value === "flat" ? "2000000000" : "100";
-          input.step = mode.value === "flat" ? "10000" : "0.5";
-        });
-        row.appendChild(text);
-        row.appendChild(mode);
-        row.appendChild(input);
-        rates.appendChild(row);
-      });
-      var priceLabel = document.createElement("label");
-      priceLabel.className = "block text-xs text-hive-muted";
-      priceLabel.textContent = "Prix de base au m² (FCFA)";
-      var price = document.createElement("input");
-      price.type = "number";
-      price.min = "0";
-      price.max = "2000000";
-      price.step = "10000";
-      price.value = siteSettings.priceM2 || 0;
-      price.className = "mt-1 w-full px-3 py-2 rounded-lg bg-hive-bg border border-hive-line text-white";
-      price.id = "admin-price-m2";
-      priceLabel.appendChild(price);
-      container.appendChild(coefficients);
-      container.appendChild(rates);
-      container.appendChild(priceLabel);
-    }
-
     function renderAdminEditor() {
       if (supabaseClient && !adminIsVerified) {
         throw new Error("Accès administrateur non vérifié.");
@@ -2523,7 +1963,6 @@
       buildCopyEditor();
       renderGalleryEditor();
       renderPartnerEditor();
-      buildEstimatorEditor();
       document.body.classList.add("admin-unlocked");
       document.getElementById("admin-login").classList.add("hidden");
       document.getElementById("admin-editor").classList.remove("hidden");
@@ -2658,48 +2097,6 @@
         buildCopyEditor();
       }).catch(function(error) {
         setAdminStatus("Erreur lors de l’enregistrement des textes : " + error.message);
-      });
-    });
-
-    document.getElementById("save-estimator").addEventListener("click", function() {
-      var valid = true;
-      document.querySelectorAll("[data-profile-coefficient]").forEach(function(input) {
-        var value = Number(input.value);
-        if (!Number.isFinite(value) || value < 0 || value > 10) valid = false;
-        else PROFILE_COEFFICIENTS[input.dataset.profileCoefficient] = value;
-      });
-      var costItems = {};
-      document.querySelectorAll("[data-cost-value]").forEach(function(input) {
-        var key = input.dataset.costValue;
-        var mode = document.querySelector('[data-cost-mode="' + key + '"]').value;
-        var value = Number(input.value);
-        var max = mode === "flat" ? 2000000000 : 100;
-        if (!Number.isFinite(value) || value < 0 || value > max) valid = false;
-        else costItems[key] = { mode: mode, value: value };
-      });
-      var price = Number(document.getElementById("admin-price-m2").value);
-      if (!Number.isFinite(price) || price < 0 || price > 2000000) valid = false;
-      if (!valid) {
-        setAdminStatus("Valeurs invalides : coefficients de 0 à 10, taux de 0 à 100 %, forfaits jusqu’à 2 000 000 000 FCFA et prix jusqu’à 2 000 000 FCFA/m².");
-        return;
-      }
-      siteSettings.coefficients = PROFILE_COEFFICIENTS;
-      PROFILE_COST_ITEMS = costItems;
-      siteSettings.costItems = PROFILE_COST_ITEMS;
-      siteSettings.rates = Object.keys(PROFILE_COST_ITEMS).reduce(function(rates, key) {
-        rates[key] = PROFILE_COST_ITEMS[key].mode === "percent" ? PROFILE_COST_ITEMS[key].value / 100 : 0;
-        return rates;
-      }, {});
-      PROFILE_COST_RATES = siteSettings.rates;
-      siteSettings.priceM2 = price;
-      document.getElementById("sim-price").value = price;
-      syncCostControls();
-      persistSiteSettings().then(function() {
-        calculateBudget();
-        setAdminStatus("Paramètres de l’estimateur enregistrés.");
-        buildEstimatorEditor();
-      }).catch(function(error) {
-        setAdminStatus("Erreur lors de l’enregistrement des paramètres : " + error.message);
       });
     });
 
@@ -3059,7 +2456,6 @@
     if (supabaseClient) {
       loadRemoteSiteSettings().then(function() {
         applySavedCopy();
-        syncCostControls();
         if (Array.isArray(siteSettings.gallery)) {
           siteSettings.gallery.forEach(function(saved, index) {
             if (!galleryData[index] || !saved) return;
@@ -3067,12 +2463,8 @@
             if (typeof saved.cat === "string") galleryData[index].cat = saved.cat;
           });
         }
-        if (Number.isFinite(Number(siteSettings.priceM2)) && Number(siteSettings.priceM2) > 0) {
-          document.getElementById("sim-price").value = siteSettings.priceM2;
-        }
         renderGallery();
         renderPartners();
-        calculateBudget();
       }).catch(function(error) {
         console.error("Impossible de charger le contenu partagé Supabase.", error);
       });

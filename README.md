@@ -1,6 +1,6 @@
 # THE HIVE — Bureau d’études BTP
 
-Site vitrine de THE HIVE, bureau d’études techniques basé à Libreville, au Gabon. Le site présente les prestations, les projets réalisés et l’équipe, et propose un estimateur de coûts ainsi qu’une demande de devis par WhatsApp.
+Site vitrine de THE HIVE, bureau d’études techniques basé à Libreville, au Gabon. Le site présente les prestations, les projets réalisés, l’équipe et une demande de devis par WhatsApp.
 
 **Site en ligne :** https://kiranorules.github.io/THE-HIVE-241/
 
