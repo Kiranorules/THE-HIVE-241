@@ -6,7 +6,8 @@ Site vitrine de THE HIVE, bureau d’études techniques basé à Libreville, au 
 
 ## Contenu
 
-- `index.html` — site et interface d’administration intégrés à la page.
+- `index.html` — site vitrine et interface d’administration protégée par Supabase Auth.
+- `confidentialite.html` — notice de confidentialité sur les demandes de devis et la mesure d’audience.
 - `assets/brand/` — ressources de marque.
 - `assets/projects/` — visuels des projets.
 - `supabase-config.js` — paramètres publics de connexion à Supabase et de mesure d’audience.
@@ -29,7 +30,7 @@ Le site est publié avec GitHub Pages à l’adresse indiquée ci-dessus. Pour c
 
 ## Configuration Supabase (facultative)
 
-Le site peut fonctionner comme vitrine statique; Supabase sert aux fonctions d’administration du contenu et des images.
+Le site fonctionne comme vitrine statique. L’administration du contenu et des images est désactivée sans Supabase Auth; aucun code d’accès local ne protège les modifications. Les écritures doivent rester protégées par les règles RLS décrites ci-dessous.
 
 1. Dans le tableau de bord Supabase, exécutez `supabase-setup.sql` une fois dans l’éditeur SQL.
 2. Dans `supabase-config.js`, renseignez l’URL du projet et sa clé **publishable/anon**.

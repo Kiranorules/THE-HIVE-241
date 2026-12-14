@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>THE HIVE — Bureau d’études BTP à Libreville | Structure</title>
+<title>THE HIVE — Bureau d’études BTP à Libreville</title>
 <meta name="description" content="THE HIVE, bureau d’études techniques BTP à Libreville (Gabon) : plans architecturaux, études de structure béton armé, VRD, rendus 3D, CCTP et appels d’offres. 37 projets conçus. Devis sur WhatsApp au +241 077 21 94 69.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://kiranorules.github.io/THE-HIVE-241/">
@@ -16,14 +16,14 @@
 <meta property="og:site_name" content="THE HIVE BTP">
 <meta property="og:locale" content="fr_GA">
 <meta property="og:url" content="https://kiranorules.github.io/THE-HIVE-241/">
-<meta property="og:title" content="THE HIVE — Bureau d’études BTP à Libreville | Structure">
+<meta property="og:title" content="THE HIVE — Bureau d’études BTP à Libreville">
 <meta property="og:description" content="Plans, études de structure, VRD et rendus 3D pour vos projets au Gabon. 37 projets conçus, de la villa au quai maritime. Devis rapide sur WhatsApp.">
 <meta property="og:image" content="https://kiranorules.github.io/THE-HIVE-241/assets/projects/villa-lagoon-mirage/01.jpg">
 <meta property="og:image:width" content="1440">
 <meta property="og:image:height" content="810">
 <meta property="og:image:alt" content="Villa Lagoon Mirage à Lambaréné, projet conçu par THE HIVE">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="THE HIVE — Bureau d’études BTP à Libreville | Structure">
+<meta name="twitter:title" content="THE HIVE — Bureau d’études BTP à Libreville">
 <meta name="twitter:description" content="Plans, études de structure, VRD et rendus 3D pour vos projets au Gabon. Devis rapide sur WhatsApp.">
 <meta name="twitter:image" content="https://kiranorules.github.io/THE-HIVE-241/assets/projects/villa-lagoon-mirage/01.jpg">
 
@@ -94,8 +94,8 @@
 }
 </script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="supabase-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script defer src="supabase-config.js"></script>
 
 <!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -103,9 +103,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;700;800&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <!-- Tailwind CSS CDN -->
-<script src="https://cdn.tailwindcss.com"></script>
+<script defer src="https://cdn.tailwindcss.com"></script>
 <script>
-  tailwind.config = {
+  window.tailwind = window.tailwind || {};
+  window.tailwind.config = {
     darkMode: 'class',
     theme: {
       extend: {
@@ -131,8 +132,8 @@
 </script>
 
 <!-- GSAP + ScrollTrigger CDN -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 
 <style>
   :root {
@@ -275,6 +276,10 @@
   .city-node:hover {
     transform: scale(1.3);
   }
+  .city-node:focus-visible .main-dot {
+    stroke: #FFFFFF;
+    stroke-width: 4;
+  }
   .city-node circle.main-dot {
     fill: #FFFFFF;
     stroke: var(--bg-main);
@@ -319,13 +324,12 @@
     <div class="max-w-7xl mx-auto px-6 flex items-center justify-between gap-4">
 
       <a href="#sec-1" class="flex items-center gap-3" aria-label="THE HIVE — Accueil">
-        <img src="assets/brand/the-hive-logo.png" alt="Logo officiel THE HIVE" class="w-12 h-10 shrink-0 object-contain">
+        <img src="assets/brand/the-hive-logo.png" alt="Logo officiel THE HIVE" width="48" height="40" class="w-12 h-10 shrink-0 object-contain">
         <div class="flex flex-col">
           <span class="font-title font-extrabold text-lg leading-none tracking-tight">THE HIVE</span>
           <span class="font-mono text-[10px] text-hive-muted tracking-wider uppercase mt-0.5">Concevoir autrement</span>
         </div>
       </a>
-
       <!-- Navigation Menu -->
       <nav class="hidden lg:flex items-center gap-6 text-xs font-mono uppercase tracking-wider text-hive-muted">
         <a href="#sec-1" class="hover:text-white transition-colors">Accueil</a>
@@ -340,7 +344,7 @@
       <div class="flex items-center gap-3">
         <a href="https://wa.me/241077219469?text=Bonjour%20THE%20HIVE%2C%20je%20souhaite%20des%20informations%20pour%20un%20projet%20BTP." target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-hive-line bg-hive-bgCard text-white font-mono text-xs hover:bg-hive-bgHover transition-all">
           <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.157 4.228 4.305-1.129z"/></svg>
-          +241 077 21 94 69
+          WhatsApp
         </a>
         <a href="#devis" class="inline-flex px-4 py-2 rounded-lg bg-white text-hive-bg font-title font-bold text-xs uppercase tracking-wider hover:bg-hive-muted transition-all shadow-md">
           Demander un devis
@@ -349,13 +353,14 @@
     </div>
   </header>
 
-  <!-- Bouton WhatsApp Flottant sur toutes les pages -->
+  <!-- Bouton WhatsApp flottant unique -->
   <a href="https://wa.me/241077219469?text=Bonjour%20THE%20HIVE%2C%20je%20souhaite%20discuter%20d%27un%20projet." target="_blank" rel="noopener" aria-label="Contact WhatsApp rapide" class="fixed bottom-6 right-6 z-50 flex items-center gap-3 p-3.5 bg-white hover:bg-hive-muted text-hive-bg rounded-full shadow-2xl transition-all duration-300 hover:scale-105 group border border-white">
     <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.157 4.228 4.305-1.129z"/></svg>
     <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 font-mono text-xs font-semibold pr-1">
-      WhatsApp Direct (+241 077 21 94 69)
+      WhatsApp
     </span>
   </a>
+  <a href="#devis" class="fixed bottom-24 right-6 z-50 rounded-full border border-white bg-hive-bgCard px-4 py-3 font-title text-xs font-bold uppercase tracking-wider text-white shadow-2xl hover:bg-hive-bgHover" aria-label="Demander un devis gratuit">Devis gratuit</a>
 
   <main>
     <!-- Accueil -->
@@ -428,17 +433,17 @@
           <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
             <span class="font-mono text-xs text-hive-muted">01</span>
             <h3 class="mt-4 font-title font-bold text-white">Conception architecturale</h3>
-            <p class="mt-2 text-sm text-hive-muted">Conception architecturale et études de faisabilité.</p>
+            <p class="mt-2 text-sm text-hive-muted">Études de faisabilité, plans d’implantation, plans de niveaux, façades et coupes. Les formats livrés et le calendrier sont définis au devis selon le programme et les pièces disponibles.</p>
           </article>
           <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
             <span class="font-mono text-xs text-hive-muted">02</span>
             <h3 class="mt-4 font-title font-bold text-white">Études techniques</h3>
-            <p class="mt-2 text-sm text-hive-muted">Plans, études techniques et dossiers d’exécution.</p>
+            <p class="mt-2 text-sm text-hive-muted">Études de structure en béton armé, notes de calcul et plans de coffrage/ferraillage selon la mission. Les délais sont précisés après examen du projet et des données géotechniques.</p>
           </article>
           <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
             <span class="font-mono text-xs text-hive-muted">03</span>
             <h3 class="mt-4 font-title font-bold text-white">Visualisations 3D</h3>
-            <p class="mt-2 text-sm text-hive-muted">Rendus 3D immersifs et visualisations de projets.</p>
+            <p class="mt-2 text-sm text-hive-muted">Modélisation et perspectives intérieures ou extérieures pour présenter les volumes, matériaux et ambiances. Nombre de vues, formats et calendrier convenus au devis, avec ajustements selon le niveau de détail demandé.</p>
           </article>
           <article class="p-6 rounded-2xl bg-hive-bgCard border border-hive-line">
             <span class="font-mono text-xs text-hive-muted">04</span>
@@ -746,7 +751,7 @@
       <button onclick="prevLightbox()" class="absolute left-6 text-white text-3xl font-mono hover:text-hive-muted p-2">&#8249;</button>
       <button onclick="nextLightbox()" class="absolute right-6 text-white text-3xl font-mono hover:text-hive-muted p-2">&#8250;</button>
       <div class="max-w-4xl max-h-[85vh] flex flex-col items-center">
-        <img id="lb-img" src="" alt="" class="max-h-[70vh] w-auto object-contain rounded-xl border border-hive-line mb-4">
+        <img id="lb-img" src="" alt="" width="1440" height="810" decoding="async" class="max-h-[70vh] w-auto object-contain rounded-xl border border-hive-line mb-4">
         <div class="text-center">
           <span id="lb-cat" class="font-mono text-xs uppercase tracking-widest text-hive-muted block mb-1"></span>
           <h3 id="lb-title" class="font-title font-bold text-xl text-white"></h3>
@@ -756,7 +761,7 @@
 
     <div id="project-image-viewer" class="fixed inset-0 z-[60] bg-black/95 backdrop-blur-md flex items-center justify-center p-4 hidden" role="dialog" aria-modal="true" aria-label="Aperçu de la photo du projet">
       <button type="button" id="close-project-image" class="absolute top-6 right-6 text-white text-3xl font-mono hover:text-hive-muted" aria-label="Fermer l’aperçu">&times;</button>
-      <img id="project-image-large" src="" alt="" class="max-h-[85vh] max-w-full object-contain rounded-xl border border-hive-line">
+      <img id="project-image-large" src="" alt="" width="1440" height="810" decoding="async" class="max-h-[85vh] max-w-full object-contain rounded-xl border border-hive-line">
     </div>
 
     <!-- Implantation et devis -->
@@ -773,7 +778,8 @@
             </p>
 
             <div class="relative w-full max-w-[460px] bg-hive-bgCard border border-hive-line p-6 rounded-2xl shadow-xl">
-              <svg class="w-full h-auto" viewBox="0 0 500 520">
+              <svg class="w-full h-auto" viewBox="0 0 500 520" role="group" aria-label="Carte interactive du Gabon">
+                <title>Carte schématique du Gabon et de ses pôles d’intervention</title>
                 <path class="gabon-shape" d="M 140,40 L 260,30 L 370,65 L 450,150 L 430,300 L 340,460 L 230,480 L 140,410 L 70,270 L 90,150 Z" />
 
                 <line x1="120" y1="160" x2="160" y2="180" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="3 3"/>
@@ -851,6 +857,21 @@
                 </div>
               </div>
 
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="f-surface" class="block font-mono text-xs uppercase tracking-wider text-hive-muted mb-1">Surface estimée (m²) — facultatif</label>
+                  <input id="f-surface" name="surface" type="number" min="0" step="1" placeholder="Ex. 120" class="w-full px-4 py-2.5 rounded-xl bg-hive-bg border border-hive-line text-sm text-white focus:outline-none focus:border-white transition-colors">
+                </div>
+                <div>
+                  <label for="f-budget" class="block font-mono text-xs uppercase tracking-wider text-hive-muted mb-1">Budget indicatif — facultatif</label>
+                  <input id="f-budget" name="budget" type="text" maxlength="80" placeholder="Ex. à définir" class="w-full px-4 py-2.5 rounded-xl bg-hive-bg border border-hive-line text-sm text-white focus:outline-none focus:border-white transition-colors">
+                </div>
+              </div>
+              <div>
+                <label for="f-delai" class="block font-mono text-xs uppercase tracking-wider text-hive-muted mb-1">Délai souhaité — facultatif</label>
+                <input id="f-delai" name="delai" type="text" maxlength="120" placeholder="Ex. démarrage souhaité en septembre" class="w-full px-4 py-2.5 rounded-xl bg-hive-bg border border-hive-line text-sm text-white focus:outline-none focus:border-white transition-colors">
+              </div>
+
               <div>
                 <label for="f-besoin" class="block font-mono text-xs uppercase tracking-wider text-hive-muted mb-1">Descriptif du besoin *</label>
                 <textarea id="f-besoin" name="besoin" rows="3" required placeholder="Précisez votre demande (conception 3D, calcul de structure, suivi de chantier...)" class="w-full px-4 py-2.5 rounded-xl bg-hive-bg border border-hive-line text-sm text-white focus:outline-none focus:border-white transition-colors resize-none"></textarea>
@@ -865,7 +886,8 @@
                 </button>
               </div>
 
-              <p id="qs" class="text-xs font-mono text-hive-muted mt-2 text-center" role="status"></p>
+              <p id="qs" class="text-xs font-mono text-hive-muted mt-2 text-center" role="status" aria-live="polite"></p>
+              <p class="text-xs text-hive-muted text-center">Nous vous répondrons dès que possible, généralement sous deux jours ouvrés.</p>
             </form>
           </div>
 
@@ -895,7 +917,7 @@
           <label for="admin-email" class="block text-xs font-mono uppercase text-hive-muted">E-mail administrateur</label>
           <input id="admin-email" type="email" autocomplete="username" class="w-full px-4 py-3 rounded-xl bg-hive-bg border border-hive-line text-white">
         </div>
-        <label id="admin-password-label" for="admin-password" class="block text-xs font-mono uppercase text-hive-muted">Code d’accès local</label>
+        <label id="admin-password-label" for="admin-password" class="block text-xs font-mono uppercase text-hive-muted">Mot de passe administrateur</label>
         <input id="admin-password" type="password" minlength="8" autocomplete="current-password" required class="w-full px-4 py-3 rounded-xl bg-hive-bg border border-hive-line text-white">
         <button id="admin-login-submit" type="submit" class="px-5 py-3 rounded-xl bg-white text-hive-bg font-title font-bold text-xs uppercase">Continuer</button>
         <p id="admin-login-status" class="text-sm text-hive-muted" role="status"></p>
@@ -947,7 +969,7 @@
     <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-sm">
       <div>
         <div class="flex items-center gap-3 mb-3">
-          <img src="assets/brand/the-hive-logo.png" alt="Logo officiel THE HIVE" class="w-10 h-8 object-contain">
+          <img src="assets/brand/the-hive-logo.png" alt="Logo officiel THE HIVE" width="40" height="32" loading="lazy" decoding="async" class="w-10 h-8 object-contain">
           <span class="text-2xl font-title font-bold text-white">THE HIVE BTP</span>
         </div>
         <p class="text-hive-muted text-xs leading-relaxed mb-4">
@@ -960,7 +982,7 @@
         <h4 class="font-title font-bold text-white uppercase tracking-wider text-xs mb-3 font-mono">Coordonnées Officielle</h4>
         <ul class="space-y-2 text-xs text-hive-muted font-mono">
           <li>📍 BP 7677, Ozangué, Libreville, Gabon</li>
-          <li>📞 WhatsApp Pro : <a href="https://wa.me/241077219469" target="_blank" rel="noopener" class="text-white font-bold hover:underline">+241 077 21 94 69</a></li>
+          <li>📞 WhatsApp Pro : <a href="https://wa.me/241077219469" target="_blank" rel="noopener" class="text-white font-bold hover:underline">Écrire sur WhatsApp</a></li>
           <li>📞 Standard : <a href="tel:+241065083769" class="hover:text-white">+241 065 08 37 69</a></li>
           <li>✉️ E-mail : <a href="mailto:btphiveproject@gmail.com" class="hover:text-white">btphiveproject@gmail.com</a></li>
         </ul>
@@ -971,19 +993,22 @@
         <div class="flex flex-wrap gap-3 text-xs font-mono">
           <a href="https://wa.me/241077219469?text=Bonjour%20THE%20HIVE%2C%20je%20souhaite%20une%20assistance." target="_blank" rel="noopener" class="px-3.5 py-2 rounded-lg bg-hive-bg text-white border border-hive-line hover:bg-hive-bgHover transition-all flex items-center gap-2">
             <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.157 4.228 4.305-1.129z"/></svg>
-            WhatsApp Direct (+241 077 21 94 69)
+            WhatsApp
           </a>
           <a href="https://www.facebook.com/people/The-Hive-BTP/61573713868358/" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-hive-line hover:border-white">Facebook</a>
           <a href="https://www.tiktok.com/@thehivebtp" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-hive-line hover:border-white">TikTok</a>
           <a href="https://www.goafricaonline.com/ga/1202020-the-hive-batiment-travaux-publics-libreville-gabon" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-hive-line hover:border-white">GoAfricaOnline</a>
         </div>
-        <button type="button" id="privacy-preferences" class="mt-4 text-xs text-hive-muted underline hover:text-white">Gérer mes préférences de mesure d’audience</button>
+        <div class="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-xs">
+          <a href="confidentialite.html" class="text-hive-muted underline hover:text-white">Notice de confidentialité</a>
+          <button type="button" id="privacy-preferences" class="text-hive-muted underline hover:text-white">Gérer mes préférences de mesure d’audience</button>
+        </div>
       </div>
     </div>
   </footer>
 
   <aside id="analytics-consent" class="fixed bottom-4 left-4 right-4 z-[65] mx-auto max-w-2xl rounded-xl border border-hive-line bg-hive-bgCard p-5 shadow-2xl hidden" aria-label="Consentement à la mesure d’audience">
-    <p class="text-sm text-white">La mesure d’audience est facultative et ne sera activée qu’avec votre accord.</p>
+    <p class="text-sm text-white">La mesure d’audience est facultative et ne sera activée qu’avec votre accord. <a href="confidentialite.html" class="underline hover:text-white">En savoir plus</a>.</p>
     <div class="mt-4 flex flex-wrap gap-3">
       <button type="button" id="analytics-accept" class="rounded-lg bg-white px-4 py-2 text-xs font-bold text-hive-bg">Accepter</button>
       <button type="button" id="analytics-decline" class="rounded-lg border border-hive-line px-4 py-2 text-xs text-white">Refuser</button>
@@ -992,8 +1017,8 @@
 
   <!-- Application Logic JS -->
   <script>
+    window.addEventListener("DOMContentLoaded", function() {
     var ADMIN_SETTINGS_KEY = "the-hive-admin-settings";
-    var ADMIN_PASSWORD_KEY = "the-hive-admin-password-hash";
     var DEFAULT_PARTNERS = [
       { id: "mbia-wane", name: "MBIA WANÈ" },
       { id: "sawana-services", name: "Sawana Services" },
@@ -1030,8 +1055,10 @@
     var adminIsVerified = false;
 
     function persistSiteSettings() {
+      if (!supabaseClient || !adminIsVerified) {
+        return Promise.reject(new Error("Une session administrateur Supabase vérifiée est requise."));
+      }
       saveSiteSettings();
-      if (!supabaseClient) return Promise.resolve();
       return supabaseClient.from("site_content").upsert({
         key: "main",
         value: siteSettings,
@@ -1077,6 +1104,15 @@
       document.getElementById("admin-email").required = true;
       document.getElementById("admin-password-label").textContent = "Mot de passe";
       document.getElementById("admin-password").minLength = 1;
+    } else {
+      document.getElementById("admin-mode-label").textContent = "Administration indisponible";
+      document.getElementById("admin-deployment-notice").textContent =
+        "Configurez Supabase Auth et les règles RLS avant d’utiliser l’administration. Aucun accès local n’est proposé.";
+      document.getElementById("admin-login-help").textContent =
+        "L’administration nécessite un compte Supabase Auth autorisé.";
+      document.getElementById("admin-login-submit").disabled = true;
+      document.getElementById("admin-email").disabled = true;
+      document.getElementById("admin-password").disabled = true;
     }
 
     function trackEvent(name, parameters) {
@@ -1368,6 +1404,9 @@
         image.src = imageUrl;
         image.alt = imageName;
         image.loading = "lazy";
+        image.decoding = "async";
+        image.width = 1440;
+        image.height = 810;
         image.className = "w-full h-full object-cover";
         preview.appendChild(image);
         tile.appendChild(preview);
@@ -1734,6 +1773,14 @@
       });
     }
     renderGallery();
+    document.querySelectorAll("#galerie-grid > div").forEach(function(card) {
+      card.addEventListener("keydown", function(event) {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          card.click();
+        }
+      });
+    });
 
     var lbIdx = 0;
     function openLightbox(idx) {
@@ -1784,6 +1831,16 @@
       renderProjects();
       document.getElementById("sec-projets").scrollIntoView({ behavior: "smooth", block: "start" });
     }
+    document.querySelectorAll(".city-node").forEach(function(node) {
+      node.setAttribute("tabindex", "0");
+      node.setAttribute("role", "button");
+      node.addEventListener("keydown", function(event) {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          node.click();
+        }
+      });
+    });
 
     var COPY_TARGETS = [
       { key: "home-navigation", label: "Navigation — Accueil", selector: 'header nav a[href="#sec-1"]' },
@@ -1891,6 +1948,10 @@
           var logo = document.createElement("img");
           logo.className = "max-h-16 max-w-40 object-contain bg-white rounded-md p-1";
           logo.alt = partner.name + " — logo";
+          logo.width = 160;
+          logo.height = 64;
+          logo.loading = "lazy";
+          logo.decoding = "async";
           var defaultLogo = DEFAULT_PARTNER_LOGOS[partner.id];
           logo.hidden = !defaultLogo;
           if (defaultLogo) logo.src = defaultLogo;
@@ -1956,8 +2017,8 @@
     }
 
     function renderAdminEditor() {
-      if (supabaseClient && !adminIsVerified) {
-        throw new Error("Accès administrateur non vérifié.");
+      if (!supabaseClient || !adminIsVerified) {
+        throw new Error("Une session administrateur Supabase vérifiée est requise.");
       }
       applySavedCopy();
       buildCopyEditor();
@@ -1966,15 +2027,6 @@
       document.body.classList.add("admin-unlocked");
       document.getElementById("admin-login").classList.add("hidden");
       document.getElementById("admin-editor").classList.remove("hidden");
-    }
-
-    function hashAdminPassword(password) {
-      if (!window.crypto || !window.crypto.subtle) {
-        return Promise.reject(new Error("Le code d’accès nécessite une connexion sécurisée (HTTPS ou localhost)."));
-      }
-      return window.crypto.subtle.digest("SHA-256", new TextEncoder().encode(password)).then(function(hash) {
-        return Array.from(new Uint8Array(hash)).map(function(byte) { return byte.toString(16).padStart(2, "0"); }).join("");
-      });
     }
 
     function setAdminStatus(message) {
@@ -1990,23 +2042,19 @@
       document.getElementById("admin-panel").classList.remove("hidden");
       document.getElementById("admin-editor").classList.add("hidden");
       document.getElementById("admin-login").classList.add("hidden");
-      if (supabaseClient) {
-        verifySupabaseAdmin().then(function(isAdmin) {
-          if (isAdmin) renderAdminEditor();
-          else document.getElementById("admin-login").classList.remove("hidden");
-        }).catch(function(error) {
-          document.getElementById("admin-login").classList.remove("hidden");
-          document.getElementById("admin-login-status").textContent = "Vérification de l’accès impossible : " + error.message;
-        });
+      if (!supabaseClient) {
+        document.getElementById("admin-login").classList.remove("hidden");
+        document.getElementById("admin-login-status").textContent =
+          "Administration désactivée : configurez Supabase Auth et les règles RLS.";
         return;
       }
-      var isSetup = !localStorage.getItem(ADMIN_PASSWORD_KEY);
-      document.getElementById("admin-login").classList.remove("hidden");
-      document.getElementById("admin-login-help").textContent = isSetup
-        ? "Première utilisation : créez un code local d’au moins 8 caractères."
-        : "Saisissez votre code d’accès local.";
-      document.getElementById("admin-password").minLength = isSetup ? 8 : 1;
-      if (sessionStorage.getItem("the-hive-admin-unlocked") === "1") renderAdminEditor();
+      verifySupabaseAdmin().then(function(isAdmin) {
+        if (isAdmin) renderAdminEditor();
+        else document.getElementById("admin-login").classList.remove("hidden");
+      }).catch(function(error) {
+        document.getElementById("admin-login").classList.remove("hidden");
+        document.getElementById("admin-login-status").textContent = "Vérification de l’accès impossible : " + error.message;
+      });
       });
     });
 
@@ -2035,46 +2083,26 @@
           }
           status.textContent = "";
           input.value = "";
-          sessionStorage.setItem("the-hive-admin-unlocked", "1");
           renderAdminEditor();
         }).catch(function(error) {
           status.textContent = "Connexion impossible : " + error.message;
         });
         return;
       }
-      var savedHash = localStorage.getItem(ADMIN_PASSWORD_KEY);
-      hashAdminPassword(password).then(function(hash) {
-        if (savedHash && savedHash !== hash) {
-          status.textContent = "Code incorrect.";
-          return;
-        }
-        if (!savedHash) localStorage.setItem(ADMIN_PASSWORD_KEY, hash);
-        sessionStorage.setItem("the-hive-admin-unlocked", "1");
-        input.value = "";
-        status.textContent = "";
-        renderAdminEditor();
-      }).catch(function(error) {
-        status.textContent = error.message;
-      });
+      status.textContent = "Administration désactivée : configurez Supabase Auth et les règles RLS.";
     });
 
     document.getElementById("admin-logout").addEventListener("click", function() {
-      sessionStorage.removeItem("the-hive-admin-unlocked");
       var finishLogout = function() {
         adminIsVerified = false;
         document.getElementById("admin-editor").classList.add("hidden");
         document.getElementById("admin-login").classList.remove("hidden");
         document.getElementById("admin-login-status").textContent = "Éditeur verrouillé.";
-        document.getElementById("admin-login-help").textContent = supabaseClient
-          ? "Connectez-vous avec votre adresse e-mail et votre mot de passe Supabase."
-          : "Saisissez votre code d’accès local.";
+        document.getElementById("admin-login-help").textContent =
+          "Connectez-vous avec votre adresse e-mail et votre mot de passe Supabase.";
         closeAdminPanel();
         document.body.classList.remove("admin-unlocked");
       };
-      if (!supabaseClient) {
-        finishLogout();
-        return;
-      }
       supabaseClient.auth.signOut().then(function(result) {
         if (result.error) throw result.error;
         finishLogout();
@@ -2216,36 +2244,12 @@
       });
     });
 
-    function readAllRecords(storeName) {
-      return openProjectImageDB().then(function(database) {
-        return new Promise(function(resolve, reject) {
-          var request = database.transaction(storeName, "readonly").objectStore(storeName).getAll();
-          request.onsuccess = function() { resolve(request.result); };
-          request.onerror = function() { reject(request.error || new Error("Impossible de lire les données à sauvegarder.")); };
-        });
-      });
-    }
-
     function blobToDataUrl(blob) {
       return new Promise(function(resolve, reject) {
         var reader = new FileReader();
         reader.onload = function() { resolve(reader.result); };
         reader.onerror = function() { reject(reader.error || new Error("Impossible de préparer une image pour la sauvegarde.")); };
         reader.readAsDataURL(blob);
-      });
-    }
-
-    function replaceStoreRecords(storeName, records) {
-      return openProjectImageDB().then(function(database) {
-        return new Promise(function(resolve, reject) {
-          var transaction = database.transaction(storeName, "readwrite");
-          var store = transaction.objectStore(storeName);
-          store.clear();
-          records.forEach(function(record) { store.put(record); });
-          transaction.oncomplete = resolve;
-          transaction.onerror = function() { reject(transaction.error || new Error("Impossible de restaurer les images.")); };
-          transaction.onabort = function() { reject(transaction.error || new Error("La restauration des images a été interrompue.")); };
-        });
       });
     }
 
@@ -2370,30 +2374,11 @@
     }
 
     document.getElementById("export-admin-data").addEventListener("click", function() {
-      var assetsPromise = supabaseClient ? getRemoteBackupAssets() :
-        Promise.all([readAllRecords(SITE_ASSET_STORE_NAME), readAllRecords(IMAGE_STORE_NAME)]).then(function(stores) {
-        var assets = [];
-        stores[0].forEach(function(record) {
-          assets.push({ store: SITE_ASSET_STORE_NAME, record: record });
-        });
-        stores[1].forEach(function(record) {
-          assets.push({ store: IMAGE_STORE_NAME, record: record });
-        });
-        return Promise.all(assets.map(function(asset) {
-          return blobToDataUrl(asset.record.blob).then(function(data) {
-            return {
-              store: asset.store,
-              record: Object.assign({}, asset.record, { blob: undefined, data: data })
-            };
-          });
-        }));
-      });
-      assetsPromise.then(function(result) {
-        var assets = Array.isArray(result) ? result : result.assets;
+      getRemoteBackupAssets().then(function(result) {
         var backup = {
           schemaVersion: 1,
-          settings: Array.isArray(result) ? siteSettings : result.settings,
-          assets: assets
+          settings: result.settings,
+          assets: result.assets
         };
         var file = new Blob([JSON.stringify(backup)], { type: "application/json" });
         var url = URL.createObjectURL(file);
@@ -2422,25 +2407,7 @@
         if (backup.schemaVersion !== 1 || !backup.settings || !Array.isArray(backup.assets)) {
           throw new Error("Ce fichier de sauvegarde n’est pas reconnu.");
         }
-        if (supabaseClient) return restoreRemoteBackupAssets(backup);
-        var grouped = { "site-assets": [], "project-images": [] };
-        return Promise.all(backup.assets.map(function(asset) {
-          if (!grouped[asset.store] || !asset.record || typeof asset.record.data !== "string" || !asset.record.data.startsWith("data:image/")) {
-            throw new Error("Le fichier contient une image ou un emplacement de stockage invalide.");
-          }
-          return fetch(asset.record.data).then(function(response) { return response.blob(); }).then(function(blob) {
-            if (!blob.type.startsWith("image/")) throw new Error("Le fichier de sauvegarde contient un format invalide.");
-            var record = Object.assign({}, asset.record, { blob: blob });
-            delete record.data;
-            grouped[asset.store].push(record);
-          });
-        })).then(function() {
-          localStorage.setItem(ADMIN_SETTINGS_KEY, JSON.stringify(backup.settings));
-          return Promise.all([
-            replaceStoreRecords(SITE_ASSET_STORE_NAME, grouped[SITE_ASSET_STORE_NAME]),
-            replaceStoreRecords(IMAGE_STORE_NAME, grouped[IMAGE_STORE_NAME])
-          ]);
-        });
+        return restoreRemoteBackupAssets(backup);
       }).then(function(result) {
         setAdminStatus(result === "cleanup-warning"
           ? "Sauvegarde restaurée, mais le nettoyage de certains anciens fichiers a échoué. Consultez la console."
@@ -2477,6 +2444,9 @@
       var type = document.getElementById("f-type").value;
       var lieu = document.getElementById("f-lieu").value.trim();
       var besoin = document.getElementById("f-besoin").value.trim();
+      var surface = document.getElementById("f-surface").value.trim();
+      var budget = document.getElementById("f-budget").value.trim();
+      var delai = document.getElementById("f-delai").value.trim();
 
       if (!nom || !contact || !lieu || !besoin) {
         document.getElementById("qs").textContent = "Veuillez remplir tous les champs obligatoires (*).";
@@ -2487,7 +2457,7 @@
 
       trackEvent("lead_quote", { event_category: "Engagement", event_label: type, value: 1 });
 
-      return "Bonjour THE HIVE,\n\nJe souhaite demander un devis.\n- Nom : " + nom + "\n- Contact : " + contact + "\n- Type d'ouvrage : " + type + "\n- Localisation : " + lieu + "\n- Description : " + besoin;
+      return "Bonjour THE HIVE,\n\nJe souhaite demander un devis.\n- Nom : " + nom + "\n- Contact : " + contact + "\n- Type d'ouvrage : " + type + "\n- Localisation : " + lieu + "\n- Surface estimée : " + (surface || "Non précisée") + "\n- Budget indicatif : " + (budget || "Non précisé") + "\n- Délai souhaité : " + (delai || "Non précisé") + "\n- Description : " + besoin;
     }
 
     document.getElementById("send-wa").addEventListener("click", function() {
@@ -2495,7 +2465,7 @@
       if (!m) return;
       window.open("https://wa.me/241077219469?text=" + encodeURIComponent(m), "_blank", "noopener");
       trackEvent("quote_whatsapp_click", { event_category: "Engagement" });
-      document.getElementById("qs").textContent = "WhatsApp s’ouvre avec votre message pré-rempli.";
+      document.getElementById("qs").textContent = "Votre message est prêt dans WhatsApp. Envoyez-le depuis l’application pour nous le transmettre.";
     });
 
     document.getElementById("send-mail").addEventListener("click", function() {
@@ -2503,11 +2473,11 @@
       if (!m) return;
       trackEvent("quote_email_click", { event_category: "Engagement" });
       window.location.href = "mailto:btphiveproject@gmail.com?subject=" + encodeURIComponent("Demande de devis - THE HIVE BTP") + "&body=" + encodeURIComponent(m);
-      document.getElementById("qs").textContent = "Votre application e-mail s’ouvre avec votre demande.";
+      document.getElementById("qs").textContent = "Votre application e-mail s’ouvre avec votre demande. Envoyez l’e-mail pour nous la transmettre.";
     });
 
     // --- GSAP ANIMATIONS & PROGRESS ---
-    gsap.registerPlugin(ScrollTrigger);
+    if (window.gsap && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
 
     window.addEventListener('scroll', function() {
       var winScroll = document.documentElement.scrollTop;
@@ -2516,7 +2486,7 @@
       document.getElementById('scroll-progress').style.width = scrolled + '%';
     });
 
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (window.gsap && window.ScrollTrigger && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       document.querySelectorAll('.stat-num').forEach(function(counter) {
         var target = +counter.getAttribute('data-target');
         counter.innerText = '0';
@@ -2533,6 +2503,12 @@
       link.addEventListener("click", function() {
         trackEvent("contact_whatsapp_click", { event_category: "Engagement", event_label: link.getAttribute("aria-label") || link.textContent.trim() });
       });
+    });
+    window.openLightbox = openLightbox;
+    window.closeLightbox = closeLightbox;
+    window.prevLightbox = prevLightbox;
+    window.nextLightbox = nextLightbox;
+    window.selectCity = selectCity;
     });
   </script>
 </body>
